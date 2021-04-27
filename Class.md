@@ -25,7 +25,20 @@ Description: relevant info.
 
 * code:  
 ```
- -insert the code of the type here-
+async saveReportData(reportDto:report){
+    let report:Report = await buildReportData(reportDto);
+
+    let usecase:ReportDataUseCases = ReportDataUseCasesFactory();
+    report = await usecase.saveData(report);
+
+    const domain = await usecase.getDomainByReportId(report.id);
+    let domainGateway = new DomainGateway();
+    await domainGateway.updateDateLastModified(domain.domain.properties.ptSystemNodeId);
+
+    let transfer:report = buildReportTransferDto(report);
+
+    return transfer;
+}
 ```
 
 
@@ -41,7 +54,12 @@ Description: relevant info.
 
 * code:  
 ```
- -insert the code of the type here-
+async getReportData(reportId:string){
+    let usecase:ReportDataUseCases = ReportDataUseCasesFactory();
+    let report:Report  = await usecase.getData(reportId);
+    let transfer:report = buildReportTransferDto(report);
+    return transfer;
+ }
 ```
 
 
@@ -57,7 +75,17 @@ Description: relevant info.
 
 * code:  
 ```
- -insert the code of the type here-
+async delete(reportId:string) { 
+
+    let usecase:ReportDataUseCases = ReportDataUseCasesFactory();
+
+    let domainGateway = new DomainGateway();
+    const domain = await usecase.getDomainByReportId(reportId);
+
+    await usecase.delete(reportId);
+    await domainGateway.updateDateLastModified(domain.domain.properties.ptSystemNodeId);
+
+ }
 ```
 
 
@@ -73,7 +101,10 @@ Description: relevant info.
 
 * code:  
 ```
- -insert the code of the type here-
+async removeReportOnCache(reportId:string) {
+    const gateway:QueryServiceGateway = new QueryServiceGateway();
+    gateway.removeReportFromCache(reportId);
+}
 ```
 
 
