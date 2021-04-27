@@ -1,0 +1,2 @@
+[information of ReportConfig](https://github.com/alexblue150/wiki-report/wiki/ReportDtsTypes#reportcongif)
+[information of report](https://github.com/alexblue150/wiki-report/wiki/ReportDtsTypes#report)
