@@ -1,7 +1,7 @@
 ***
 # ReportBuilderService
 ***
-Description: relevant info.
+Description: class that modifies reports in the databases, create reports, delete reports and manages reports.
 
 > * [Contents](https://github.com/alexblue150/wiki-report/wiki/Class#contents)
 >     - [saveReportData](https://github.com/alexblue150/wiki-report/wiki/Class#savereportdata)
@@ -17,7 +17,7 @@ Description: relevant info.
 ### saveReportData
 
 * calling variable: [report](https://github.com/alexblue150/wiki-report/wiki/ReportDtoTypes#report)
-* Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
+* Description: gets the data and modifies it, saves the new data and the date of the modification
 
 
 * code:  
@@ -44,7 +44,7 @@ async saveReportData(reportDto:report){
 
 * calling variable: string
 * return: transfer
-* Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
+* Description: gets tge information of a report
 
 
 * code:  
@@ -63,7 +63,7 @@ async getReportData(reportId:string){
 
 * calling variable: string
 * return: transfer
-* Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
+* Description: deletes a report in the database
 
 
 * code:  
@@ -86,7 +86,7 @@ async delete(reportId:string) {
 ### removeReportOnCache
 
 * calling variable: string
-* Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
+* Description: deletes a report that is on the cache (only deletes cache)
 
 
 * code:  
