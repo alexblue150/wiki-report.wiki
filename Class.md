@@ -3,12 +3,12 @@
 ***
 Description: relevant info.
 
-> * contents
->     - info
->     - info
->     - info
->     - info
-> * code
+> * [Contents](https://github.com/alexblue150/wiki-report/wiki/Class#contents)
+>     - [saveReportData](https://github.com/alexblue150/wiki-report/wiki/Class#savereportdata)
+>     - [getReportData](https://github.com/alexblue150/wiki-report/wiki/Class#getreportdata)
+>     - [delete](https://github.com/alexblue150/wiki-report/wiki/Class#delete)
+>     - [removeReportOnCache](https://github.com/alexblue150/wiki-report/wiki/Class#removereportoncache)
+> * [Code](https://github.com/alexblue150/wiki-report/wiki/Class#code)
 
 ## Contents
 
@@ -30,7 +30,7 @@ Description: relevant info.
 
 
 
-### getReporData
+### getReportData
 
 * Description: descripcion del contenido
 
