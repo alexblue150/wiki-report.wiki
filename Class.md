@@ -16,11 +16,7 @@ Description: relevant info.
 
 ### saveReportData
 
-* Description: descripcion del contenido
-
-| contents | Datatype | description |
-| :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
+* Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
 
 
 * code:  
