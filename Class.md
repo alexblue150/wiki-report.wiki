@@ -42,11 +42,9 @@ async saveReportData(reportDto:report){
 
 ### getReportData
 
-* Description: descripcion del contenido
-
-| contents | Datatype | description |
-| :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
+* calling variable: string
+* return: transfer
+* Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
 
 
 * code:  
@@ -63,11 +61,9 @@ async getReportData(reportId:string){
 
 ### delete
 
-* Description: descripcion del contenido
-
-| contents | Datatype | description |
-| :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
+* calling variable: string
+* return: transfer
+* Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
 
 
 * code:  
@@ -89,11 +85,8 @@ async delete(reportId:string) {
 
 ### removeReportOnCache
 
-* Description: descripcion del contenido
-
-| contents | Datatype | description |
-| :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
+* calling variable: string
+* Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
 
 
 * code:  
