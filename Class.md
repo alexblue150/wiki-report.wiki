@@ -16,7 +16,7 @@ Description: relevant info.
 
 ### saveReportData
 
-*calling variable: [report](https://github.com/alexblue150/wiki-report/wiki/ReportDtoTypes#report)
+* calling variable: [report](https://github.com/alexblue150/wiki-report/wiki/ReportDtoTypes#report)
 * Description: que diablos hace esta cosa (cambiar tambien para todo lo demas)
 
 
