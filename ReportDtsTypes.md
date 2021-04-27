@@ -4,7 +4,7 @@
 
 ***
 
-### Reportcongif
+### ReportCongif
 * Description: configuration of an report
 
 | contents | Datatype | Description |
@@ -29,46 +29,106 @@
 
 
 ### report
-* Description:
+* Description: the information of a repot
 
 | contents | Datatype | description |
 | :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
-
+| id | string |  | 
+| nodes | node[] |  |
+| relationships | relationship[] |  |  
+| customColumns | column[] |  | 
+| filter | filter |  | 
+| sorts | sort[] |  | 
 
 * code:  
 ```
- -insert the code of the type here-
+export type report = {
+    id:string
+    nodes:node[],
+    relationships:relationship[],
+    customColumns:column[],
+    filter:filter,
+    sorts: sort[],
+}
 ```
 
 
 
 ### node
-* Description: descripcion del contenido
+* Description: 
 
 | contents | Datatype | description |
 | :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
+| id | string |  |
+| name | string |  |
+| alias | string |  |
+| optionalMatch | boolean |  |
+| categoryParentId | string |  |
+| color? | string |  |
+| x | number |  |
+| y | number |  |
+| columns | column[] |  |
 
 
 * code:  
 ```
- -insert the code of the type here-
+export type node = {
+    id:string,
+    name:string,
+    alias:string,
+    optionalMatch:boolean,
+    categoryParentId:string,
+    color?:string,
+
+    x:number,
+    y:number,
+    
+    columns:column[]
+}
 ```
 
 
 
 ### relationship
-* Description: descripcion del contenido
+* Description:
 
 | contents | Datatype | description |
 | :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
-
+| id | string |  |
+| name | string |  |
+| alias | string |  |
+| optionalMatch | boolean |  |
+| relationshipInstanceId | string |  |
+| sourceId | string |  |
+| targetId | string |  |
+| relType | string |  |
+| pathType | string |  |
+| controlPoints | string |  |
+| originControl | string |  |
+| targetControl | string |  |
+| strokeWidth | string |  |
+| columns | column[] |  |
 
 * code:  
 ```
- -insert the code of the type here-
+export type relationship = {
+    id:string,
+    name:string,
+    alias:string,
+    optionalMatch:boolean,
+    relationshipInstanceId:string,
+    sourceId:string,
+    targetId:string,
+
+    relType:string,
+    pathType:string,
+    controlPoints:string[],
+    originControl:string,
+    targetControl:string,
+    strokeWidth:string,
+
+    columns:column[]
+}
 ```
 
 
@@ -78,12 +138,25 @@
 
 | contents | Datatype | description |
 | :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
-
+| Id | string |  |
+| alias | string |  |
+| header | string |  |
+| dataType | string |  |
+| order | nunber |  |
+| visible | boolean |  |
+| propertyParentId? | string |  |
 
 * code:  
 ```
- -insert the code of the type here-
+export type column = {
+    id:string,
+    alias:string,
+    header:string,
+    dataType:string,
+    order:number,
+    visible:boolean,
+    propertyParentId?:string,
+}
 ```
 
 
@@ -93,12 +166,16 @@
 
 | contents | Datatype | description |
 | :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
-
+| id | string |  |
+| columns | column[] |  |
 
 * code:  
 ```
- -insert the code of the type here-
+export type customColumnsHandler = {
+    id:string,
+    
+    columns:column[]
+}
 ```
 
 
@@ -108,12 +185,25 @@
 
 | contents | Datatype | description |
 | :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
-
+| typeOfFilter | string |  | 
+| order | number |  | 
+| column? | string |  | 
+| operator? | string |  | 
+| value? | any |  | 
+| filters? | filter[] |  | 
+| parentId? | string |  | 
 
 * code:  
 ```
- -insert the code of the type here-
+export type filter = {
+    typeOfFilter:string,
+    order:number,
+    column?:string,
+    operator?:string,
+    value?:any,
+    filters?:filter[],
+    parentId?:string,
+}
 ```
 
 
@@ -123,12 +213,20 @@
 
 | contents | Datatype | description |
 | :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
+| id | string |  | 
+| direction | string |  | 
+| columnId | string |  | 
+| order | number |  | 
 
 
 * code:  
 ```
- -insert the code of the type here-
+export type sort = {
+  id: string,
+  direction:string,
+  columnId: string,
+  order: number,
+}
 ```
 
 
@@ -138,10 +236,30 @@
 
 | contents | Datatype | description |
 | :---: | :---: | :--- |
-| lorem | ipsum  | dolor sit amet | 
-
+| columnName | string |  |
+| columnTyoe | string |  | 
+| columnAlias | string |  | 
+| columnHeader | string |  | 
+| columnHeader | string |  | 
+| order | number |  | 
+| parentId | String |  | 
+| parentAlias | string |  | 
+| parentType | string |  | 
+| sort | any |  | 
+| parentCategory? | string |  | 
 
 * code:  
 ```
- -insert the code of the type here-
+export type columnToDisplay = {
+    columnName:string,
+    columnType:string,
+    columnAlias:string,
+    columnHeader:string,
+    order:number,
+    parentId:string,
+    parentAlias:string,
+    parentType:string,
+    sort:any,
+    parentCategory?:string
+}
 ```
